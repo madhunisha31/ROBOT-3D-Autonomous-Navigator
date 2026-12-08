@@ -38,5 +38,5 @@ An AI-powered 3D autonomous mobile robot navigation simulator built in Python us
 ---
 
 ## 👥 Team & Contributors
-- **[Madhunisha](https://github.com)** – *3D Environment Modeling, A* Pathfinding & LiDAR Mapping*
-- **[Friend's Name](https://github.com)** – *Natural-Language Command Parser, Telemetry HUD & Simulation Testing*
+- **[Madhunisha](https://github.com/madhunisha31)** – *3D Environment Modeling, A* Pathfinding & LiDAR Mapping*
+- **[Agalya S](https://github.com/AgalyaS1757)** – *Natural-Language Command Parser, Telemetry HUD & Simulation Testing*
